@@ -1,1 +1,1 @@
-# python-traing-tasks
+# python-training-tasks
